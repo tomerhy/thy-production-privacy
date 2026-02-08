@@ -18,28 +18,36 @@
         strong { color: #2c3e50; }
         ul { padding-left: 20px; }
         li { margin: 8px 0; }
-        .highlight { background: #fff3cd; padding: 15px; border-radius: 8px; margin: 20px 0; }
+        .analytics-notice {
+            background: #fff3cd;
+            border: 1px solid #ffc107;
+            border-radius: 8px;
+            padding: 16px;
+            margin: 20px 0;
+        }
+        .analytics-notice strong {
+            color: #856404;
+        }
+        a { color: #ff0000; }
     </style>
 </head>
 <body>
     <h1>Privacy Policy</h1>
-    <p><strong>Extension:</strong> YouTube Smart Transcript (THY Production)</p>
+    <p><strong>App:</strong> YouTube Smart Transcript (THY Production)</p>
     <p><strong>Last updated:</strong> 2026-02-08</p>
 
     <h2>Overview</h2>
-    <p>YouTube Smart Transcript is a browser extension that extracts and displays video transcripts from YouTube. This policy explains how we handle your data.</p>
+    <p>YouTube Smart Transcript is a browser extension that extracts and displays video transcripts from YouTube. You can view, copy, and export transcripts in multiple formats (TXT, SRT, Markdown).</p>
 
     <h2>Data We Collect</h2>
     
-    <div class="highlight">
-        <strong>Analytics Data (Google Analytics 4):</strong>
-        <p>We use Google Analytics 4 to collect anonymous usage statistics to improve the extension. This includes:</p>
+    <div class="analytics-notice">
+        <strong>Analytics Notice:</strong> We use Google Analytics 4 to collect anonymous usage statistics to improve the extension. This includes:
         <ul>
-            <li>Extension load events (when the extension is used)</li>
-            <li>Feature usage (copy, export, language selection)</li>
+            <li>Extension usage events (load, feature usage)</li>
             <li>Error events (to help us fix bugs)</li>
         </ul>
-        <p>This data is anonymous and does not include any personally identifiable information. We do not track video content, transcript text, or browsing history.</p>
+        <p style="margin-bottom: 0;">This data is anonymous and does not include video content, transcript text, or personally identifiable information.</p>
     </div>
 
     <h2>What We Do NOT Collect</h2>
@@ -54,14 +62,11 @@
     <ul>
         <li>Transcript processing is handled entirely locally on your device.</li>
         <li>Analytics data is used only to understand feature usage and improve the extension.</li>
-        <li>We do not sell or share your data with any third party (except Google Analytics for aggregated statistics).</li>
+        <li>We do not sell or share your data with any third party.</li>
     </ul>
 
     <h2>Data Storage</h2>
-    <ul>
-        <li>A random client ID is stored locally in your browser (localStorage) to track unique users anonymously.</li>
-        <li>No other data is stored by the extension.</li>
-    </ul>
+    <p>A random client ID is stored locally in your browser (localStorage) to track unique users anonymously for analytics purposes. No other data is stored by the extension.</p>
 
     <h2>Third-Party Services</h2>
     <ul>
@@ -72,19 +77,15 @@
     <h2>Permissions Justification</h2>
     <ul>
         <li><strong>activeTab:</strong> Required to access the current YouTube video page and extract transcript data.</li>
-        <li><strong>host_permissions (youtube.com):</strong> Required to fetch transcript data from YouTube's API.</li>
-        <li><strong>host_permissions (google-analytics.com):</strong> Required to send anonymous usage analytics.</li>
+        <li><strong>Host permissions (youtube.com):</strong> Required to fetch transcript data from YouTube's API.</li>
+        <li><strong>Host permissions (google-analytics.com):</strong> Required to send anonymous usage analytics.</li>
     </ul>
 
     <h2>Your Choices</h2>
-    <p>If you prefer not to send analytics data, you can:</p>
-    <ul>
-        <li>Use browser extensions that block Google Analytics</li>
-        <li>Uninstall the extension</li>
-    </ul>
+    <p>If you prefer not to send analytics data, you can use browser extensions that block Google Analytics, or uninstall the extension.</p>
 
     <h2>Contact</h2>
-    <p>If you have any questions about this privacy policy, contact: <strong>THY Production</strong></p>
-    <p>GitHub: <a href="https://github.com/tomerhy/youtube-smart-transcript" target="_blank">https://github.com/tomerhy/youtube-smart-transcript</a></p>
+    <p>If you have any questions, contact: <strong>THY Production</strong></p>
+    <p>GitHub: <a href="https://github.com/tomerhy/youtube-smart-transcript" target="_blank">github.com/tomerhy/youtube-smart-transcript</a></p>
 </body>
 </html>
