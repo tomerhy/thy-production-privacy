@@ -10,6 +10,7 @@ This repository contains privacy policies for all THY Production browser extensi
 | X Video URL Exporter | [View Policy](https://tomerhy.github.io/thy-production-privacy/x-bookmarks-exporter/) |
 | Wisper AI | [View Policy](https://tomerhy.github.io/thy-production-privacy/wisper-ai/) |
 | YouTube Smart Transcript | [View Policy](https://tomerhy.github.io/thy-production-privacy/youtube-smart-transcript/) |
+| Instagram Saved Media Exporter | [View Policy](https://tomerhy.github.io/thy-production-privacy/instagram-saved-exporter/) |
 
 ## Structure
 
@@ -22,6 +23,8 @@ thy-production-privacy/
 ├── wisper-ai/
 │   └── index.html
 ├── youtube-smart-transcript/
+│   └── index.html
+├── instagram-saved-exporter/
 │   └── index.html
 └── README.md
 ```
